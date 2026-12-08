@@ -3,24 +3,59 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shop & Checkout</title>
+  <title>phone accessories</title>
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #222; }
-    .container { display: grid; grid-template-columns: 1.5fr 1fr; gap: 2rem; }
-    @media (max-width: 700px) { .container { grid-template-columns: 1fr; } }
+     .image-container {
+      display: flex;
+      flex-wrap: wrap;
+      position:relative;
+      padding: 0px;
+      margin-bottom: 15px;
+
+  
+   /* Keeps the container the same size as the image */
+  }
+
+  .image-container img {
+   margin-top:-25px;
+  width: 100%;
+    height: 150px;
+    margin-left:-15px;
+    margin-right:-15px;
+
+    
+  }
+
+  .centered-name {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Shifts text back by half its own width/height */
+    color: white;
+    font-size:36px;
+    font-weight: bold;
+    text-align: center;
+  }
+    body { font-family: system-ui, sans-serif; width: 100%; margin: 1.5rem auto; padding: 0 1rem; color:black; background-color: #010422; }
+
+    .container { display: grid; grid-template-columns: 7.5fr 1fr; gap: 1.5rem;  ;}
+    @media (max-width: 960px) { .container { grid-template-columns: 2fr; } }
     
     /* Product Grid */
     .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; }
-    .card { border: 1px solid #581212; border-radius: 8px; padding: 1rem; text-align: center; }
-    .card img { width: 100%; height: 250px; object-fit: cover; border-radius: 4px; background: #ebecb2; }
-    .btn { background: #111; color: #fff; border: none; padding: 0.5rem 0.8rem; border-radius: 4px; cursor: pointer; }
+    .card { border: 1px solid #581212; background-color:white; border-radius: 8px; padding: 1rem; text-align: center; }
+    .card img { width: 100%; height: 250px; object-fit: cover; border-radius: 4px; background: #c3c550; }
+    img {
+      box-shadow: 5px 5px 10px 2px black;
+    }
+    .btn { background: #111; color: #fa2c2c; border: none; padding: 0.5rem 0.8rem; border-radius: 4px; cursor: pointer; }
     .btn:hover { background: #333; }
     
     /* Cart & Form */
-    .sidebar { border: 1px solid #ddd; border-radius: 8px; padding: 1.25rem; background: #f0ab6c; }
+    .sidebar {align-items: center; width:60%; border: 1px solid #ddd; border-radius: 8px; padding: 3.25rem; background: #ecb682; }
     .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 0.6rem 0; border-bottom: 1px solid #e5e5e5; }
     .qty-controls button { padding: 0.2rem 0.5rem; margin: 0 0.2rem; cursor: pointer; }
-    .del-btn { background: #d9534f; color: white; border: none; border-radius: 4px; padding: 0.25rem 0.5rem; cursor: pointer; margin-left: 0.4rem; }
+    .del-btn { background: #f04a44; color: rgb(5, 20, 1); border: none; border-radius: 4px; padding: 0.25rem 0.5rem; cursor: pointer; margin-left: 0.4rem; }
     
     form { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1.5rem; }
     input, textarea { padding: 0.6rem; border: 1px solid #ccc; border-radius: 4px; font-size: 1rem; }
@@ -30,16 +65,22 @@
 </head>
 <body>
 
-  <h1>welcome to ours wholesales market.</h1>
+
+  <div class="image-container">
+  <img src="image/WeChat Image_20261208092024.jpg" alt="Product photo">
+  <span class="centered-name">wholesales phone accessories.</span>
+</div>
 
   <div class="container">
     <!-- Product Catalog -->
     <div>
-      <h2>Products</h2>
+      <h2 style="color:white">Welcome to <u>D&W ny trading inc.</u> we do online preorder wholesales and local wholesales (stores only),Free local delivery on any order over $50, Please call our sales representive Tel:<a href="tel:+17187376818"> (718) 737-6818</a></h2>
       <div class="products" id="product-list"></div>
     </div>
-
-    <!-- Cart & Checkout Form -->
+  </div>
+  <br>
+  <br>
+   <!-- Cart & Checkout Form -->
     <div class="sidebar">
       <h2>Your Cart</h2>
       <div id="cart-items"><p>Cart is empty.</p></div>
@@ -53,25 +94,118 @@
         <!-- <input type="hidden" name="_captcha" value="false"> -->
 
         <!-- Hidden field populated with cart items upon submit -->
-        <textarea name="Order_Details" id="order-details" hidden></textarea>
-
+     
         <input type="text" name="Customer_Name" placeholder="Full Name" required>
-        <input type="email" name="Customer_Email" placeholder="Email Address" required>
+        <input type="number" name="Customer_Phone" placeholder="Phone Number" required>
         <input type="text" name="Shipping_Address" placeholder="Shipping Address" required>
-        
+        <label for="start-date"><b>Select Delivery Date:</b></label>
+      
+
+    <input type="date" id="start-date" name="start_date for delivery" required>
+    <p>If we cann't ship the date you selected, so we will ship to you as soon as possible (2-3days), sorry for any inconvenience, thanks you.</p>
+
+  <label for="message">
+    <b>Message:</b></label>
+        <textarea type="text" name="message" id=
+        "message" placeholder="If you have any question or comment, please text me here,thanks you." rows="15" cols="10"></textarea>
         <button type="submit" class="submit-btn">Place Order</button>
       
       </form>
+      <h6>Stores Policy: No return & No refund, All the merchandise we could exchange in 30days if any damages or broken.</h6>
     </div>
-  </div>
 
   <script>
     // 1. Sample Product Data
     const products = [
-      { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/05.jpg" },
+      { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/2.jpg" },
+
       { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
+
+      { id: 3, name: "Car charger", price: 2.75, img: "image/05.jpg" },
+
+      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" },
+
+
+       { id: 5, name: "Cable for iphone/samsung", price: 2.75, img: "image/05.jpg" },
+
+
+      { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
+
       { id: 3, name: "Car charger", price: 2.75, img: "image/2.jpg" },
-      { id: 4, name: "Fast charger for samsung/iphone", price: 2.75, img: "image/008.jpg" }
+
+      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" },
+      
+      { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/05.jpg" },
+
+      { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
+
+      { id: 3, name: "Car charger", price: 2.75, img: "image/2.jpg" },
+
+      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" },
+       { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/05.jpg" },
+
+      { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
+
+      { id: 3, name: "Car charger", price: 2.75, img: "image/2.jpg" },
+
+      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" },
+      
+      { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/05.jpg" },
+
+      { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
+
+      { id: 3, name: "Car charger", price: 2.75, img: "image/2.jpg" },
+
+      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" },
+      
+      { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/05.jpg" },
+
+      { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
+
+      { id: 3, name: "Car charger", price: 2.75, img: "image/2.jpg" },
+
+      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" },
+      
+      { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/05.jpg" },
+
+      { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
+
+      { id: 3, name: "Car charger", price: 2.75, img: "image/2.jpg" },
+
+      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" },
+      
+      { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/05.jpg" },
+
+      { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
+
+      { id: 3, name: "Car charger", price: 2.75, img: "image/2.jpg" },
+
+      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" },
+      
+      { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/05.jpg" },
+
+      { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
+
+      { id: 3, name: "Car charger", price: 2.75, img: "image/2.jpg" },
+
+      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" },
+      
+      { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/05.jpg" },
+
+      { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
+
+      { id: 3, name: "Car charger", price: 2.75, img: "image/2.jpg" },
+
+      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" },
+      
+      { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/05.jpg" },
+
+      { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
+
+      { id: 3, name: "Car charger", price: 2.75, img: "image/2.jpg" },
+
+      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" }
+
     ];
 
     let cart = [];
