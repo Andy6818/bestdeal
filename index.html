@@ -150,236 +150,9 @@
   </div>
   <br>
   <br>
-   
+   <script src="script.js"></script>
   <script>
-    // 1. Sample Product Data
-    const products = [
-      { id: 1, name: "Cable for iphone/samsung", price: 2.75, img: "image/2.jpg" },
-
-      { id: 2, name: "Cable for iphone", price: 1.75, img: "image/3.jpg" },
-
-      { id: 3, name: "Car charger", price: 2.75, img: "image/05.jpg" },
-
-      { id: 4, name: "Cable for samsung/iphone", price: 2.75, img: "image/008.jpg" },
-
-
-       { id: 5, name: "Cable for iphone/samsung", price: 2.75, img: "image/026.jpg" },
-
-
-      { id: 6, name: "Cable for iphone1", price: 1.75, img: "image/036.jpg" },
-
-      { id: 7, name: "Car charger2", price: 2.75, img: "image/37.jpg" },
-
-      { id: 8, name: "Cable for samsung/iphone3", price: 2.75, img: "image/38.jpg" },
-      
-      { id: 9, name: "Cable for iphone/samsung4", price: 2.75, img: "image/043.jpg" },
-
-      { id: 10, name: "Cable for iphone5", price: 1.75, img: "image/92.jpg" },
-
-      { id: 11, name: "Car charger6", price: 2.75, img: "image/101.jpg" },
-
-      { id: 12, name: "Cable for samsung/iphone7", price: 2.75, img: "image/102.jpg" },
-       { id: 13, name: "Cable for iphone/samsung8", price: 2.75, img: "image/105.jpg" },
-
-      { id: 14, name: "Cable for iphone9", price: 1.75, img: "image/106.jpg" },
-
-      { id: 15, name: "Car charger10", price: 2.75, img: "image/108.jpg" },
-
-      { id: 16, name: "Cable for samsung/iphone11", price: 2.75, img: "image/121.jpg" },
-      
-      { id: 17, name: "Cable for iphone/samsung12", price: 2.75, img: "image/122.jpg" },
-
-      { id: 18, name: "Cable for iphone13", price: 1.75, img: "image/123.jpg" },
-
-      { id: 19, name: "Car charger14", price: 2.75, img: "image/125.jpg" },
-
-      { id: 20, name: "Cable for samsung/iphone15", price: 2.75, img: "image/126.jpg" },
-      
-      { id: 21, name: "Cable for iphone/samsung16", price: 2.75, img: "image/131.jpg" },
-
-      { id: 22, name: "Cable for iphone17", price: 1.75, img: "image/145.jpg" },
-
-      { id: 23, name: "Car charger18", price: 2.75, img: "image/151.jpg" },
-
-      { id: 24, name: "Cable for samsung/iphone19", price: 2.75, img: "image/158.jpg" },
-      
-      { id: 25, name: "Cable for iphone/samsung20", price: 2.75, img: "image/207.jpg" },
-
-      { id: 26, name: "Cable for iphone21", price: 1.75, img: "image/216.jpg" },
-
-      { id: 27, name: "Car charger22", price: 2.75, img: "image/221.jpg" },
-
-      { id: 27, name: "Cable for samsung/iphone23", price: 2.75, img: "image/230.jpg" },
-      
-      { id: 29, name: "Cable for iphone/samsung24", price: 2.75, img: "image/238.jpg" },
-
-      { id: 30, name: "Cable for iphone25", price: 1.75, img: "image/248.jpg" },
-
-      { id: 31, name: "Car charger26", price: 2.75, img: "image/302.jpg" },
-
-      { id: 32, name: "Cable for samsung/iphone27", price: 2.75, img: "image/305.jpg" },
-      
-      { id: 33, name: "Cable for iphone/samsung28", price: 2.75, img: "image/312.jpg" },
-
-      { id: 34, name: "Cable for iphone29", price: 1.75, img: "image/348.jpg" },
-
-      { id: 35, name: "Car charger30", price: 2.75, img: "image/404.jpg" },
-
-      { id: 36, name: "Cable for samsung/iphone31", price: 2.75, img: "image/421.jpg" },
-      
-      { id: 37, name: "Cable for iphone/samsung32", price: 2.75, img: "image/422.jpg" },
-
-      { id: 38, name: "Cable for iphone33", price: 1.75, img: "image/436.jpg" },
-
-      { id: 39, name: "Car charger34", price: 2.75, img: "image/505.jpg" },
-
-      { id: 40, name: "Cable for samsung/iphone35", price: 2.75, img: "image/515.jpg" },
-      
-      { id: 41, name: "Cable for iphone/samsung36", price: 2.75, img: "image/520.jpg" },
-
-      { id: 42, name: "Cable for iphone37", price: 1.75, img: "image/524.jpg" },
-
-      { id: 43, name: "Car charger38", price: 2.75, img: "image/538.jpg" },
-
-      { id: 44, name: "Cable for samsung/iphon39e", price: 2.75, img: "image/551.jpg" },
-      
-      { id: 45, name: "Cable for iphone25", price: 1.75, img: "image/607.jpg" },
-
-      { id: 46, name: "Car charger26", price: 2.75, img: "image/608.jpg" },
-
-      { id: 47, name: "Cable for samsung/iphone27", price: 2.75, img: "image/609.jpg" },
-      
-      { id: 48, name: "Cable for iphone/samsung28", price: 2.75, img: "image/629.jpg" },
-
-      { id: 49, name: "Cable for iphone29", price: 1.75, img: "image/655.jpg" },
-
-      { id: 50, name: "Car charger30", price: 2.75, img: "image/666.jpg" },
-
-      { id: 51, name: "Cable for samsung/iphone31", price: 2.75, img: "image/701.jpg" },
-      
-      { id: 52, name: "Cable for iphone/samsung32", price: 2.75, img: "image/702.jpg" },
-
-      { id: 53, name: "Cable for iphone33", price: 1.75, img: "image/703.jpg" },
-
-      { id: 54, name: "Car charger34", price: 2.75, img: "image/705.jpg" },
-
-      { id: 55, name: "Cable for samsung/iphone35", price: 2.75, img: "image/706.jpg" },
-      
-      { id: 56, name: "Cable for iphone/samsung36", price: 2.75, img: "image/708.jpg" },
-
-      { id: 57, name: "Cable for iphone37", price: 1.75, img: "image/730.jpg" },
-
-      { id: 58, name: "Car charger38", price: 2.75, img: "image/742.jpg" },
-
-      { id: 59, name: "Cable for samsung/iphon39e", price: 2.75, img: "image/747.jpg" },
-
-       { id: 60, name: "Cable for samsung/iphone35", price: 2.75, img: "image/750.jpg" },
-      
-      { id: 61, name: "Cable for iphone/samsung36", price: 2.75, img: "image/755.jpg" },
-
-      { id: 62, name: "Cable for iphone37", price: 1.75, img: "image/801.jpg" },
-
-      { id: 63, name: "Car charger38", price: 2.75, img: "image/808.jpg" },
-
-      { id: 64, name: "Cable for samsung/iphon39e", price: 2.75, img: "image/809.jpg" },
-      
-      { id: 65, name: "Cable for iphone25", price: 1.75, img: "image/846.jpg" },
-
-      { id: 66, name: "Car charger26", price: 2.75, img: "image/922.jpg" },
-
-      { id: 67, name: "Cable for samsung/iphone27", price: 2.75, img: "image/939.jpg" },
-      
-      { id: 68, name: "Cable for iphone/samsung28", price: 2.75, img: "image/942.jpg" },
-
-      { id: 69, name: "Cable for iphone29", price: 1.75, img: "image/1032.jpg" },
-
-      { id: 70, name: "Car charger30", price: 2.75, img: "image/2406.jpg" },
-
-      { id: 71, name: "Cable for samsung/iphone31", price: 2.75, img: "image/2449.jpg" },
-      
-      { id: 72, name: "Cable for iphone/samsung32", price: 2.75, img: "image/2935.jpg" },
-
-      { id: 73, name: "Cable for iphone33", price: 1.75, img: "image/2945.jpg" },
-
-      { id: 74, name: "Car charger34", price: 2.75, img: "image/3205.jpg" },
-
-      { id: 75, name: "Cable for samsung/iphone35", price: 2.75, img: "image/3221.jpg" },
-      
-      { id: 76, name: "Cable for iphone/samsung36", price: 2.75, img: "image/3236.jpg" },
-
-      { id: 77, name: "Cable for iphone37", price: 1.75, img: "image/3251.jpg" },
-
-      { id: 78, name: "Car charger38", price: 2.75, img: "image/3304.jpg" },
-
-      { id: 79, name: "Cable for samsung/iphon39e", price: 2.75, img: "image/3317.jpg" },
-
-      
-       { id: 81, name: "Cable for samsung/iphone35", price: 2.75, img: "image/3334.jpg" },
-      
-      { id: 82, name: "Cable for iphone/samsung36", price: 2.75, img: "image/3343.jpg" },
-
-      { id: 83, name: "Cable for iphone37", price: 1.75, img: "image/3354.jpg" },
-
-      { id: 84, name: "Car charger38", price: 2.75, img: "image/3448.jpg" },
-
-      { id: 85, name: "Cable for samsung/iphon39e", price: 2.75, img: "image/3503.jpg" },
-      
-      { id: 86, name: "Cable for iphone25", price: 1.75, img: "image/3559.jpg" },
-
-      { id: 87, name: "Car charger26", price: 2.75, img: "image/3613.jpg" },
-
-      { id: 88, name: "Cable for samsung/iphone27", price: 2.75, img: "image/3626.jpg" },
-      
-      { id: 89, name: "Cable for iphone/samsung28", price: 2.75, img: "image/3707.jpg" },
-
-      { id: 90, name: "Cable for iphone29", price: 1.75, img: "image/3719.jpg" },
-
-      { id: 91, name: "Car charger30", price: 2.75, img: "image/3743.jpg" },
-
-      { id: 92, name: "Cable for samsung/iphone31", price: 2.75, img: "image/3841.jpg" },
-      
-      { id: 93, name: "Cable for iphone/samsung32", price: 2.75, img: "image/3852.jpg" },
-
-      { id: 94, name: "Cable for iphone33", price: 1.75, img: "image/3910.jpg" },
-
-      { id: 95, name: "Car charger34", price: 2.75, img: "image/4002.jpg" },
-
-      { id: 96, name: "Cable for samsung/iphone35", price: 2.75, img: "image/4015.jpg" },
-      
-      { id: 97, name: "Cable for iphone/samsung36", price: 2.75, img: "image/4106.jpg" },
-
-      { id: 98, name: "Cable for iphone37", price: 1.75, img: "image/4927.jpg" },
-
-      { id: 99, name: "Car charger38", price: 2.75, img: "image/5055.jpg" },
-
-      { id: 100, name: "Cable for samsung/iphon39e", price: 2.75, img: "image/5104.jpg" },
-
-      { id: 101, name: "Cable for iphone/samsung32", price: 2.75, img: "image/5115.jpg" },
-
-      { id: 102, name: "Cable for iphone33", price: 1.75, img: "image/5136.jpg" },
-
-      { id: 103, name: "Car charger34", price: 2.75, img: "image/5145.jpg" },
-
-      { id: 104, name: "Cable for samsung/iphone35", price: 2.75, img: "image/5224.jpg" },
-      
-      { id: 105, name: "Cable for iphone/samsung36", price: 2.75, img: "image/5831.jpg" },
-
-      { id: 106, name: "Cable for iphone37", price: 1.75, img: "image/33641.jpg" },
-
-      { id: 107, name: "Car charger38", price: 2.75, img: "image/33641.jpg" },
-
-      { id: 108, name: "Car charger38", price: 2.75, img: "image/40225.jpg" },
-
-     { id: 109, name: "Car charger38", price: 2.75, img: "image/40855.jpg" },
-
-     
-
-
-
-
-
-
-    ];
+    
 
     let cart = [];
 
@@ -390,6 +163,7 @@
         <div class="card">
           <img src="${p.img}" alt="${p.name}">
           <h4>${p.name}</h4>
+          <h3 style="color:red">${p.available}</h3>
           <p>$${p.price.toFixed(2)}</p>
           <button class="btn" onclick="addToCart(${p.id})">Add to Cart</button>
         </div>
@@ -445,6 +219,7 @@
             <div>
                <strong>${item.name}</strong><br>
               <img  width=35px height=45px style="box-shadow:none"src="${item.img}" ><br>
+              <small>${item.available}</small><br>
              <small>$${item.price.toFixed(2)} x ${item.qty} = $${subtotal.toFixed(2)}</small>
             </div>
             <br><br><br>
@@ -471,7 +246,7 @@
 
       // Format cart items into readable text for the email body
       const summaryLines = cart.map(item => 
-        `${item.name} (Qty: ${item.qty}) - $${(item.price * item.qty).toFixed(2)}`
+        `${item.name} ${item.available} (Qty: ${item.qty}) - $${(item.price * item.qty).toFixed(2)}`
       );
       const grandTotal = document.getElementById("cart-total").textContent;
       summaryLines.push(`\nTotal: $${grandTotal}`);
@@ -480,6 +255,6 @@
       document.getElementById("order-details").value = summaryLines.join("\n");
     });
   </script>
-<script src="script.js"></script>
+
 </body>
 </html>
