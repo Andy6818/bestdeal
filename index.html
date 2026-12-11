@@ -52,7 +52,7 @@
     .btn:hover { background: #333; }
     
     /* Cart & Form */
-    .sidebar { border: 1px solid #ddd; width:300px; border-radius: 8px; padding: 3.25rem; background: #ecb682; }
+    .sidebar { border: 1px solid #ddd; width:418px; border-radius: 8px; padding: 3.25rem; background: #ecb682; }
     .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 0.6rem 0; border-bottom: 1px solid #e5e5e5; }
     .qty-controls button { padding: 0.2rem 0.5rem; margin: 0 0.2rem; cursor: pointer; }
     .del-btn { background: #f04a44; color: rgb(5, 20, 1); border: none; border-radius: 4px; padding: 0.25rem 0.5rem; cursor: pointer; margin-left: 0.4rem; }
@@ -97,7 +97,7 @@
   <!-- <span class="centered-name">wholesales phone accessories.</span> -->
 </div>
 <h1 style="color:white; text-align: center; ">Wholesales only (stores)</h1>
-<h2 style="color:white">Welcome to <u>D&W ny trading inc.</u> we do online preorder wholesales and local wholesales (stores only),Free local delivery on any order over $50.<br> Please call our sales representive (Andy) Tel:<a href="tel:+17187376818"> (718) 737-6818 </a> </h2>
+<h2 style="color:white">Welcome to <u>D&W ny trading inc.</u> we do online preorder wholesales (stores only),Free local delivery on any order over $50.<br> Please call our sales representive (Andy) Tel:<a href="tel:+17187376818"> (718) 737-6818 </a> </h2>
   
  <button id="cart-btn" type="button" class="btn">
         <span id="show-hide-cart">Show</span> Cart
@@ -162,7 +162,8 @@
       productListEl.innerHTML += `
         <div class="card">
           <img src="${p.img}" alt="${p.name}">
-          <h4>${p.name}</h4>
+          <h3>${p.name}</h3>
+          <h5>${p.description}</h5>
           <h3 style="color:red">${p.available}</h3>
           <p>$${p.price.toFixed(2)}</p>
           <button class="btn" onclick="addToCart(${p.id})">Add to Cart</button>
@@ -219,7 +220,7 @@
             <div>
                <strong>${item.name}</strong><br>
               <img  width=35px height=45px style="box-shadow:none"src="${item.img}" ><br>
-              <small>${item.available}</small><br>
+             
              <small>$${item.price.toFixed(2)} x ${item.qty} = $${subtotal.toFixed(2)}</small>
             </div>
             <br><br><br>
@@ -246,7 +247,7 @@
 
       // Format cart items into readable text for the email body
       const summaryLines = cart.map(item => 
-        `${item.name} ${item.available} (Qty: ${item.qty}) - $${(item.price * item.qty).toFixed(2)}`
+        `${item.name} (Qty: ${item.qty}) - $${(item.price * item.qty).toFixed(2)}`
       );
       const grandTotal = document.getElementById("cart-total").textContent;
       summaryLines.push(`\nTotal: $${grandTotal}`);
