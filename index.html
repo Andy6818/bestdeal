@@ -220,7 +220,7 @@
             <div>
                <strong>${item.name}</strong><br>
               <img  width=35px height=45px style="box-shadow:none"src="${item.img}" ><br>
-             
+             <small style="color:red">${item.description}</small><br>
              <small>$${item.price.toFixed(2)} x ${item.qty} = $${subtotal.toFixed(2)}</small>
             </div>
             <br><br><br>
@@ -247,7 +247,7 @@
 
       // Format cart items into readable text for the email body
       const summaryLines = cart.map(item => 
-        `${item.name} (Qty: ${item.qty}) - $${(item.price * item.qty).toFixed(2)}`
+        `${item.name}${item.description} (Qty: ${item.qty}) - $${(item.price * item.qty).toFixed(2)}`
       );
       const grandTotal = document.getElementById("cart-total").textContent;
       summaryLines.push(`\nTotal: $${grandTotal}`);

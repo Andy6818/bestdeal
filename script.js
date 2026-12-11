@@ -30,13 +30,13 @@ cartBtn.addEventListener("click", () => {
 
       { id: 6, name: "headphone for samsung / iphone item:#0006",available: "assort color: black,white", description: "(6pack x $2.75each)",price: 16.50, img: "image/043.jpg" },
 
-      { id: 7, name: "3-in-1 car holder item:#0007", available: "available", description: "(1pack x $5.50each)",price: 5.50, img: "image/92.jpg" },
+      { id: 7, name: "3-in-1 car holder item:#0007", available: "available", description: "(1pack x $6.50each)",price: 6.50, img: "image/92.jpg" },
 
-      { id: 8, name: "bicycle holder item:#0008",available: "available",description: "(6pack x $5.50each)", price: 33.00, img: "image/105.jpg" },
+      { id: 8, name: "bicycle holder item:#0008",available: "available",description: "(1pack x $5.75each)", price: 5.75, img: "image/105.jpg" },
       
       { id: 9, name: "usb to iphone cable for iphone item:#0009",available: "available", description: "(6pack x $1.75each)",price: 10.50, img: "image/108.jpg" },
 
-      { id: 10, name: "10ft type-c to type-c for iphone / samsung item:#0010",available: "available",description: "(6pack x $2.00each)", price: 12.00, img: "image/121.jpg" },
+      { id: 10, name: "10ft type-c to type-c for iphone / samsung item:#0010",available: "assort color: black, red, blue,sirver",description: "(6pack x $2.00each)", price: 12.00, img: "image/121.jpg" },
 
       { id: 11, name: "2-in-1 usb to iphone item:#0011",available: "available",description: "(6pack x $2.75each)", price: 16.50, img: "image/122.jpg" },
 
@@ -45,9 +45,9 @@ cartBtn.addEventListener("click", () => {
 
        { id: 13, name: "usb to micro-usb cable(old styles)item:#0013", available: "available",description: "(6pack x $1.75each)",price: 10.50, img: "image/126.jpg" },
 
-      { id: 14, name: "usb to iphone item:#0014", available: "available", description: "(6pack x $2.75each)",price: 16.50, img: "image/131.jpg" },
+      { id: 14, name: "usb to iphone item:#0014", available: "assort color: black, red, blue,sirver", description: "(6pack x $2.75each)",price: 16.50, img: "image/131.jpg" },
 
-      { id: 15, name: "type-c to iphone item:#0015",available: "available", description: "(6pack x $2.75each)",price: 16.50, img: "image/145.jpg" },
+      { id: 15, name: "type-c to iphone item:#0015",available: "assort color: black, red, blue,sirver", description: "(6pack x $2.75each)",price: 16.50, img: "image/145.jpg" },
 
       { id: 16, name: "powerbank for iphone / samsung item:#0016",available: "available",description: "(1pack x $12.00each)", price: 12.00, img: "image/151.jpg" },
       
@@ -84,7 +84,7 @@ cartBtn.addEventListener("click", () => {
 
       { id: 30, name: "type-c to iphone item:#0030",available: "available", description: "(6pack x $1.75)",  price: 10.50, img: "image/3448.jpg" },
 
-      { id: 31, name: "stand for ipad item#0031", available: "available", description: "(1pack x $12.50)", price: 12.75, img: "image/3613.jpg" },
+      { id: 31, name: "stand for ipad item#0031", available: "available", description: "(1pack x $13.75)", price: 13.75, img: "image/3613.jpg" },
 
       { id: 32, name: "stand for phone item:#0032", available: "available", description: "(6pack x $2.75)", price: 16.50, img: "image/3626.jpg" },
       
@@ -126,102 +126,102 @@ cartBtn.addEventListener("click", () => {
 
       { id: 51, name: "type-c headphone for iphone / samsung item:#0051",available: "available", description: "(6pack x $2.75)",  price: 16.50, img: "image/83746.jpg" },
       
-      { id: 52, name: "Cable for iphone/samsung32 item:#0052", price: 2.75, img: "image/9540810881882934.jpg" },
+      { id: 52, name: "Cable for iphone/samsung32 item:#0052", available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/83810.jpg" },
 
-      { id: 53, name: "Cable for iphone33 item:#0053", price: 1.75, img: "image/703.jpg" },
+      { id: 53, name: "Cable for iphone33 item:#0053",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/83852.jpg" },
 
-      { id: 54, name: "Car charger34 item:#0054", price: 2.75, img: "image/39550977581675302.jpg" },
+      { id: 54, name: "Car charger34 item:#0054",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/83925.jpg" },
 
-      { id: 55, name: "Cable for samsung/iphone35 item:#0055", price: 2.75, img: "image/706.jpg" },
+      { id: 55, name: "Cable for samsung/iphone35 item:#0055",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/83942.jpg" },
       
-      { id: 56, name: "Cable for iphone/samsung36 item:#0056", price: 2.75, img: "image/52563679109175484.jpg" },
+      { id: 56, name: "Cable for iphone/samsung36 item:#0056",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/85612.jpg" },
 
-      { id: 57, name: "Cable for iphone37 item:#0057", price: 1.75, img: "image/730.jpg" },
+      { id: 57, name: "Cable for iphone37 item:#0057",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/90012.jpg" },
 
-      { id: 58, name: "Car charger38 item:#0058", price: 2.75, img: "image/742.jpg" },
+      { id: 58, name: "Car charger38 item:#0058",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/90210.jpg" },
 
-      { id: 59, name: "Cable for samsung/iphon39e item:#0059", price: 2.75, img: "image/747.jpg" },
+      { id: 59, name: "Cable for samsung/iphon39e item:#0059",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/161455.jpg" },
 
-       { id: 60, name: "Cable for samsung/iphone35 item:#0060", price: 2.75, img: "image/750.jpg" },
+       { id: 60, name: "Cable for samsung/iphone35 item:#0060",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/20261211015459.jpg" },
       
-      { id: 61, name: "Cable for iphone/samsung36 item:#0061", price: 2.75, img: "image/755.jpg" },
+      { id: 61, name: "Cable for iphone/samsung36 item:#0061",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/20261211015808.jpg" },
 
-      { id: 62, name: "Cable for iphone37 item:#0062", price: 1.75, img: "image/801.jpg" },
+      { id: 62, name: "Cable for iphone37 item:#0062",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/20261211020044.jpg" },
 
-      { id: 63, name: "Car charger38 item:#0063", price: 2.75, img: "image/808.jpg" },
+      { id: 63, name: "Car charger38 item:#0063",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/20261211020509.jpg" },
 
-      { id: 64, name: "Cable for samsung/iphon39e item:#0064", price: 2.75, img: "image/809.jpg" },
+      { id: 64, name: "Cable for samsung/iphon39e item:#0064",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/52563679109175484.jpg" },
       
-      { id: 65, name: "Cable for iphone25 item:#0065", price: 1.75, img: "image/846.jpg" },
+      { id: 65, name: "Cable for iphone25 item:#0065",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/61563333493934674.jpg" },
 
-      { id: 66, name: "Car charger26 item:#0066", price: 2.75, img: "image/922.jpg" },
+      { id: 66, name: "Car charger26 item:#0066",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/84191708755414562.jpg" },
 
-      { id: 67, name: "Cable for samsung/iphone27 item:#0067", price: 2.75, img: "image/939.jpg" },
+      { id: 67, name: "Cable for samsung/iphone27 item:#0067",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/92481208257628188.jpg" },
       
-      { id: 68, name: "Cable for iphone/samsung28 item:#0068", price: 2.75, img: "image/942.jpg" },
+      { id: 68, name: "Cable for iphone/samsung28 item:#0068",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/116561031549947765.jpg" },
 
-      { id: 69, name: "Cable for iphone29 item:#0069", price: 1.75, img: "image/1032.jpg" },
+      { id: 69, name: "Cable for iphone29 item:#0069",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/135213148648749621.jpg" },
 
-      { id: 70, name: "Car charger30 item:#0070", price: 2.75, img: "image/2406.jpg" },
+      { id: 70, name: "Car charger30 item:#0070",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/228684572861224948.jpg" },
 
-      { id: 71, name: "Cable for samsung/iphone31 item:#0071", price: 2.75, img: "image/2449.jpg" },
+      { id: 71, name: "Cable for samsung/iphone31 item:#0071",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/228721672197811303.jpg" },
       
-      { id: 72, name: "Cable for iphone/samsung32 item:#0072", price: 2.75, img: "image/2935.jpg" },
+      { id: 72, name: "Cable for iphone/samsung32 item:#0072",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/332157990790598148.jpg" },
 
-      { id: 73, name: "Cable for iphone33 item:#0073", price: 1.75, img: "image/2945.jpg" },
+      { id: 73, name: "Cable for iphone33 item:#0073",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/457127086646792947.jpg" },
 
-      { id: 74, name: "Car charger34 item:#0074", price: 2.75, img: "image/3205.jpg" },
+      { id: 74, name: "Car charger34 item:#0074", available: "available", description: "(6pack x $2.75)",price: 2.75, img: "image/477365945971819599.jpg" },
 
-      { id: 75, name: "Cable for samsung/iphone35 item:#0075", price: 2.75, img: "image/3221.jpg" },
+      { id: 75, name: "Cable for samsung/iphone35 item:#0075",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/489481706763026631.jpg" },
       
-      { id: 76, name: "Cable for iphone/samsung36 item:#0076", price: 2.75, img: "image/3236.jpg" },
+      { id: 76, name: "Cable for iphone/samsung36 item:#0076",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/516348569439060579.jpg" },
 
-      { id: 77, name: "Cable for iphone37 item:#0077", price: 1.75, img: "image/3251.jpg" },
+      { id: 77, name: "Cable for iphone37 item:#0077",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/538699412069421816.jpg" },
 
-      { id: 78, name: "Car charger38 item:#0078", price: 2.75, img: "image/3304.jpg" },
+      { id: 78, name: "Car charger38 item:#0078",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/548138901269441236.jpg" },
 
-      { id: 79, name: "Cable for samsung/iphon39e item:#0079", price: 2.75, img: "image/3317.jpg" },
+      { id: 79, name: "Cable for samsung/iphon39e item:#0079",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/612527160976303556.jpg" },
 
       
-       { id: 81, name: "Cable for samsung/iphone35 item:#0080", price: 2.75, img: "image/3334.jpg" },
+       { id: 81, name: "Cable for samsung/iphone35 item:#0080",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/612645259954560356.jpg" },
       
-      { id: 82, name: "Cable for iphone/samsung36 item:#0081", price: 2.75, img: "image/3343.jpg" },
+      { id: 82, name: "Cable for iphone/samsung36 item:#0081",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/615080506491404062.jpg" },
 
-      { id: 83, name: "Cable for iphone37 item:#0083", price: 1.75, img: "image/3354.jpg" },
+      { id: 83, name: "Cable for iphone37 item:#0083",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/643790331897706916.jpg" },
 
-      { id: 84, name: "Car charger38 item:#0084", price: 2.75, img: "image/3448.jpg" },
+      { id: 84, name: "Car charger38 item:#0084",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/657249286470942757.jpg" },
 
-      { id: 85, name: "Cable for samsung/iphon39e item:#0085", price: 2.75, img: "image/3503.jpg" },
+      { id: 85, name: "Cable for samsung/iphon39e item:#0085",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/676991999928315748.jpg" },
       
-      { id: 86, name: "Cable for iphone25 item:#0086", price: 1.75, img: "image/3559.jpg" },
+      { id: 86, name: "Cable for iphone25 item:#0086",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/682534779329802860.jpg" },
 
-      { id: 87, name: "Car charger26 item:#0087", price: 2.75, img: "image/3613.jpg" },
+      { id: 87, name: "Car charger26 item:#0087",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/694031776488681348.jpg" },
 
-      { id: 88, name: "Cable for samsung/iphone27 item:#0088", price: 2.75, img: "image/3626.jpg" },
+      { id: 88, name: "Cable for samsung/iphone27 item:#0088",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/700918598865540423.jpg" },
       
-      { id: 89, name: "Cable for iphone/samsung28 item:#0089", price: 2.75, img: "image/3707.jpg" },
+      { id: 89, name: "Cable for iphone/samsung28 item:#0089",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/713129823745568880.jpg" },
 
-      { id: 90, name: "Cable for iphone29 item:#0090", price: 1.75, img: "image/3719.jpg" },
+      { id: 90, name: "Cable for iphone29 item:#0090",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/729691531661959807.jpg" },
 
-      { id: 91, name: "Car charger30 item:#0091", price: 2.75, img: "image/3743.jpg" },
+      { id: 91, name: "Car charger30 item:#0091",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/737525619831699159.jpg" },
 
-      { id: 92, name: "Cable for samsung/iphone31 item:#0092", price: 2.75, img: "image/3841.jpg" },
+      { id: 92, name: "Cable for samsung/iphone31 item:#0092",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/737642027021983287.jpg" },
       
-      { id: 93, name: "Cable for iphone/samsung32 item:#0093", price: 2.75, img: "image/3852.jpg" },
+      { id: 93, name: "Cable for iphone/samsung32 item:#0093",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/752870950520643393.jpg" },
 
-      { id: 94, name: "Cable for iphone33 item:#0094", price: 1.75, img: "image/3910.jpg" },
+      { id: 94, name: "Cable for iphone33 item:#0094",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/766963916393292994.jpg" },
 
-      { id: 95, name: "Car charger34 item:#0095", price: 2.75, img: "image/4002.jpg" },
+      { id: 95, name: "Car charger34 item:#0095", available: "available", description: "(6pack x $2.75)",price: 2.75, img: "image/768007915190635867.jpg" },
 
-      { id: 96, name: "Cable for samsung/iphone35 item:#0096", price: 2.75, img: "image/4015.jpg" },
+      { id: 96, name: "Cable for samsung/iphone35 item:#0096",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/774859840914899219.jpg" },
       
-      { id: 97, name: "Cable for iphone/samsung36 item:#0097", price: 2.75, img: "image/4106.jpg" },
+      { id: 97, name: "Cable for iphone/samsung36 item:#0097",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/777605558751964230.jpg" },
 
-      { id: 98, name: "Cable for iphone37 item:#0098", price: 1.75, img: "image/4927.jpg" },
+      { id: 98, name: "Cable for iphone37 item:#0098",available: "available", description: "(6pack x $2.75)", price: 1.75, img: "image/792979392688950469.jpg" },
 
-      { id: 99, name: "Car charger38 item:#0099", price: 2.75, img: "image/5055.jpg" },
+      { id: 99, name: "Car charger38 item:#0099", available: "available", description: "(6pack x $2.75)",price: 2.75, img: "image/797752377017717926.jpg" },
 
-      { id: 100, name: "Cable for samsung/iphon39e item:#0100", price: 2.75, img: "image/5104.jpg" },
+      { id: 100, name: "Cable for samsung/iphon39e item:#0100",available: "available", description: "(6pack x $2.75)", price: 2.75, img: "image/819429340465253643.jpg" },
 
       { id: 101, name: "Cable for iphone/samsung32 item:#0101", price: 2.75, img: "image/5115.jpg" },
 
