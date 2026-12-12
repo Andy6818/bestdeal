@@ -228,8 +228,6 @@ cartBtn.addEventListener("click", () => {
 
       { id: 122, name: "wall charger item:#0122",available: "available", description: "(1pack x $5.75)",  price: 5.75, img: "image/IMG_7293.jpg" },
 
-      { id: 123, name: "wall charger ",available: "available", description: "(6pack x $2.75)",  price: 16.50, img: "image/IMG_7294.jpg" },
-
       { id: 124, name: "3-in-1 wall charger  item:#0124",available: "available", description: "(6pack x $3.25)",  price: 19.50, img: "image/IMG_7295.jpg" },
       
       { id: 125, name: "2-in-1 wall charger  item:#0125",available: "available", description: "(6pack x $2.75)",  price: 16.50, img: "image/IMG_7296.jpg" },
@@ -237,8 +235,6 @@ cartBtn.addEventListener("click", () => {
       { id: 126, name: "2-in-1 wall charger ",available: "available", description: "(1pack x $4.75)",  price: 4.75, img: "image/IMG_7297.jpg" },
 
       { id: 127, name: "2-in-1 wall charger item:#0127",available: "available", description: "(6pack x $2.75)",  price: 16.50, img: "image/IMG_7298.jpg" },
-      
-      { id: 128, name: "wall charger item:#0128",available: "available", description: "(6pack x $2.75)",  price: 16.50, img: "image/IMG_7299.jpg" },
 
       { id: 129, name: "2-in-1 car charger item:#0129",available: "available", description: "(6pack x $2.75)",  price: 16.50, img: "image/IMG_7300.jpg" },
 
@@ -344,8 +340,6 @@ cartBtn.addEventListener("click", () => {
       { id: 184, name: "type-c headphone for iphone / samsung item:#0184",available: "available", description: "(6pack x $2.50)",  price: 15.00, img: "image/IMG_7360.jpg" },
       
       { id: 185, name: "type-c headphone for iphone / samsung item:#0185",available: "available", description: "(6pack x $2.75)",  price: 16.50, img: "image/IMG_7362.jpg" },
-
-      { id: 186, name: "headphone for iphone item:#0186",available: "available", description: "(6pack x $2.75)",  price: 16.50, img: "image/IMG_7363.jpg" },
 
       { id: 177, name: "aux adapter headphone item:#0177",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/IMG_7375.jpg" },
 
