@@ -27,8 +27,6 @@ cartBtn.addEventListener("click", () => {
        { id: 5, name: "car holder item:#0005",available: "available",description: "(1pack x $4.75each)", price: 4.75, img: "image/37.jpg" },
 
 
-      { id: 6, name: "headphone for samsung / iphone item:#0006",available: "available", description: "(6pack x $2.75each)",price: 16.50, img: "image/043.jpg" },
-
       { id: 7, name: "3-in-1 car holder item:#0007", available: "available", description: "(1pack x $6.50each)",price: 6.50, img: "image/92.jpg" },
 
       { id: 8, name: "bicycle holder item:#0008",available: "available",description: "(1pack x $5.75each)", price: 5.75, img: "image/105.jpg" },
