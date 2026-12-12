@@ -140,8 +140,7 @@ cartBtn.addEventListener("click", () => {
 
       { id: 63, name: "universal adapter item:#0063",available: "available", description: "(1pack x $4.75)", price: 4.75, img: "image/20261211020509.jpg" },
 
-      { id: 64, name: "2-in-1 charger for iphone / samsung item:#0064",available: "available", description: "(6pack x $3.50)", price: 21.00, img: "image/52563679109175484.jpg" },
-      
+
       { id: 65, name: "10ft type-c to type-c for iphone / samsung item:#0065",available: "available", description: "(6pack x $2.25)", price: 13.50, img: "image/61563333493934674.jpg" },
 
       { id: 66, name: "Car charger item:#0066",available: "available", description: "(6pack x $2.50)", price: 15.00, img: "image/84191708755414562.jpg" },
@@ -183,8 +182,7 @@ cartBtn.addEventListener("click", () => {
 
       { id: 91, name: "wall charger item:#0091",available: "available", description: "(6pack x $3.75)", price: 22.50, img: "image/737525619831699159.jpg" },
 
-      { id: 92, name: "type-c headphone for iphone / samsung item:#0092",available: "available", description: "(6pack x $2.75)", price: 16.50, img: "image/737642027021983287.jpg" },
-      
+   
       { id: 93, name: "4-in-1 cable for iphone / samsung item:#0093",available: "available", description: "(1pack x $3.25)", price: 3.25, img: "image/752870950520643393.jpg" },
 
       { id: 94, name: "2-in-1 type-c to iphone  item:#0094",available: "available", description: "(6pack x $3.50)", price: 21.00, img: "image/IMG_7239.jpg" },
