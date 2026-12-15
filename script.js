@@ -314,19 +314,19 @@ cartBtn.addEventListener("click", () => {
       
       { id: 185, name: "type-c headphone for iphone / samsung item:#0185",available: "available", description: "(6pack x $2.75)",  price: 16.50, img: "image/IMG_7362.jpg" },
 
-      { id: 177, name: "aux adapter headphone item:#0177",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/IMG_7375.jpg" },
+      { id: 186, name: "aux adapter headphone item:#0186",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/IMG_7375.jpg" },
 
-      { id: 178, name: "aux adapter headphone item:#0178",available: "closeout deal", description: "(6pack x $1.50)",  price: 9.00, img: "image/IMG_7376.jpg" },
+      { id: 187, name: "aux adapter headphone item:#0187",available: "closeout deal", description: "(6pack x $1.50)",  price: 9.00, img: "image/IMG_7376.jpg" },
 
-      { id: 179, name: "aux adapter headphone item:#0179",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/IMG_7377.jpg" },
+      { id: 188, name: "aux adapter headphone item:#0188",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/IMG_7377.jpg" },
 
-      { id: 180, name: "aux adapter headphone item:#0180",available: "closeout deal", description: "(6pack x $1.50)",  price: 9.00, img: "image/IMG_7378.jpg" },
+      { id: 189, name: "aux adapter headphone item:#0189",available: "closeout deal", description: "(6pack x $1.50)",  price: 9.00, img: "image/IMG_7378.jpg" },
 
-      { id: 181, name: "aux adapter headphone item:#0181",available: "closeout deal", description: "(6pack x $1.50)",  price: 9.00, img: "image/IMG_7379.jpg" },
+      { id: 189, name: "aux adapter headphone item:#0189",available: "closeout deal", description: "(6pack x $1.50)",  price: 9.00, img: "image/IMG_7379.jpg" },
 
-      { id: 182, name: "aux adapter headphone item:#0182",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/IMG_7380.jpg" },
+      { id: 190, name: "aux adapter headphone item:#0190",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/IMG_7380.jpg" },
 
-     { id: 188, name: "car phone holder item:#0188",available: "available", description: "(1pack x $3.75)",  price: 3.75, img: "image/IMG_7386.jpg" },
+     { id: 191, name: "car phone holder item:#0191",available: "available", description: "(1pack x $3.75)",  price: 3.75, img: "image/IMG_7386.jpg" },
 
       { id: 194, name: "car phone holder item:#0194",available: "available", description: "(1pack x $4.75)",  price: 4.75, img: "image/IMG_7393.jpg" },
 
