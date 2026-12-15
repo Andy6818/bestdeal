@@ -116,7 +116,7 @@ cartBtn.addEventListener("click", () => {
       
       { id: 52, name: "aux adapter headphone item:#0052", available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/83810.jpg" },
 
-      { id: 53, name: "Cable for iphone33 item:#0053",available: "available", description: "(6pack x $2.75)", price: 16.50, img: "image/83852.jpg" },
+      { id: 53, name: "Cable for iphone33 item:#0053",available: "available", description: "(6pack x $2.50)", price: 15.00, img: "image/83852.jpg" },
 
       { id: 54, name: "aux adapter to aux adapter item:#0054",available: "available", description: "(6pack x $0.75)", price: 4.50, img: "image/83925.jpg" },
 
@@ -364,6 +364,20 @@ cartBtn.addEventListener("click", () => {
 
   
       { id: 220, name: "type-c headphone for iphone / samsung item:#0220", available: "available", description: "(6pack x $2.75)", price: 16.50, img: "image/IMG_7440.jpg" },
+
+      
+      { id: 221, name: "6ft usb to type-c  item:#0221",available: "available", description: "(6pack x $2.00)",  price: 12.00, img: "image/261215095108.jpg" },
+      
+      { id: 222, name: "6ft usb to iphone item:#0222",available: "available", description: "(6pack x $2.00)", price: 12.00, img: "image/20261215095559.jpg" },
+
+      { id: 223, name: "6ft type-c to type-c  item:#0223",available: "available,", description: "(6pack x $2.00)",  price: 12.00, img: "image/20261215095139.jpg" },
+
+  
+      { id: 224, name: "5-in-1 wall charger item:#0224", available: "available", description: "(1pack x $5.95)", price: 5.95, img: "image/20261215095549.jpg" },
+
+         { id: 225, name: "type-c to type-c item:#0225", available: "available", description: "(6pack x $2.00)", price: 12.00, img: "image/20261215095108.jpg" },
+
+
 
  
      
