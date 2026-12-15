@@ -40,7 +40,7 @@ cartBtn.addEventListener("click", () => {
       { id: 12, name: "type-c to iphone item:#0012",available: "available",description: "(6pack x $1.75each)", price: 10.00, img: "image/125.jpg" },
 
 
-       { id: 13, name: "usb to type-c cable for samsung", available: "available",description: "(6pack x $1.75each)",price: 10.50, img: "image/126.jpg" },
+       { id: 13, name: "usb to type-c cable for samsung item:#0013", available: "available",description: "(6pack x $1.75each)",price: 10.50, img: "image/126.jpg" },
 
   
       { id: 16, name: "powerbank for iphone / samsung item:#0016",available: "available",description: "(1pack x $12.00each)", price: 12.00, img: "image/151.jpg" },
@@ -55,7 +55,7 @@ cartBtn.addEventListener("click", () => {
       
       { id: 21, name: "10ft usb to iphone cable item:#0021",available: "assort color: black, red, blue,sirver", description: "(6pack x $2.00each)",price: 12.00, img: "image/703.jpg" },
 
-      { id: 22, name: "phone holder(magnet)item:#0022",available: "available", description: "(1pack x $2.75each)",price: 2.75, img: "image/708.jpg" },
+      { id: 22, name: "phone holde(magnet)      item:#0022",available: "available", description: "(1pack x $2.75each)",price: 2.75, img: "image/708.jpg" },
 
 
   { id: 23, name: "stand for phone item:#0023",available: "available" , description: "(1pack x $3.5each)", price: 3.5, img: "image/730.jpg" },
