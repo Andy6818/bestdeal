@@ -27,9 +27,9 @@ cartBtn.addEventListener("click", () => {
        { id: 5, name: "car holder item:#0005",available: "available",description: "(1pack x $4.75each)", price: 4.75, img: "image/37.jpg" },
 
 
-      { id: 7, name: "3-in-1 car holder item:#0007", available: "available", description: "(1pack x $6.50each)",price: 6.50, img: "image/92.jpg" },
+      { id: 7, name: "3-in-1 car holder item:#0007", available: "available", description: "(1pack x $5.50each)",price: 5.50, img: "image/92.jpg" },
 
-      { id: 8, name: "bicycle holder item:#0008",available: "available",description: "(1pack x $5.75each)", price: 5.75, img: "image/105.jpg" },
+      { id: 8, name: "bicycle holder item:#0008",available: "available",description: "(1pack x $5.50each)", price: 5.50, img: "image/105.jpg" },
       
       { id: 9, name: "usb to iphone cable for iphone item:#0009",available: "available", description: "(6pack x $1.75each)",price: 10.50, img: "image/108.jpg" },
 
@@ -58,7 +58,7 @@ cartBtn.addEventListener("click", () => {
       { id: 22, name: "phone holde(magnet)      item:#0022",available: "available", description: "(1pack x $2.75each)",price: 2.75, img: "image/708.jpg" },
 
 
-  { id: 23, name: "stand for phone item:#0023",available: "available" , description: "(1pack x $3.5each)", price: 3.5, img: "image/730.jpg" },
+  { id: 23, name: "stand for phone item:#0023",available: "available" , description: "(1pack x $4.75each)", price: 4.75, img: "image/730.jpg" },
 
 
      { id: 24, name: "Car charger / car FM Player 18 item:#0024", available: "available", description: "(1pack x $5.75each)", price: 5.75, img: "image/755.jpg" },     
@@ -82,30 +82,30 @@ cartBtn.addEventListener("click", () => {
       
       { id: 33, name: "stand for phohne item:#0033", available: "available", description: "(1pack x $3.25)", price: 3.25, img: "image/3719.jpg" },
 
-      { id: 34, name: "car phone holder item:#0034",available: "available", description: "(1pack x $6.75)",  price: 6.75, img: "image/3743.jpg" },
+      { id: 34, name: "car phone holder item:#0034",available: "SOLD OUT", description: "(1pack x $6.75)",  price: 6.75, img: "image/3743.jpg" },
 
-      { id: 35, name: "car phone holder item:#0035", available: "available", description: "(1pack x $6.50)", price: 6.50, img: "image/3841.jpg" },
+      { id: 35, name: "car phone holder item:#0035", available: "SOLD OUT", description: "(1pack x $6.50)", price: 6.50, img: "image/3841.jpg" },
 
-      { id: 36, name: "car phone holder item:#0036", available: "available", description: "(1pack x $5.50)", price: 5.50, img: "image/3852.jpg" },
+      { id: 36, name: "car phone holder item:#0036", available: "available", description: "(1pack x $4.50)", price: 4.50, img: "image/3852.jpg" },
       
 
-      { id: 38, name: "car phone holder item:#0038",available: "available", description: "(1pack x $4.75)",  price: 4.75, img: "image/4002.jpg" },
+      { id: 38, name: "car phone holder item:#0038",available: "available", description: "(1pack x $4.25)",  price: 4.25, img: "image/4002.jpg" },
 
-      { id: 39, name: "stand for phone item:#0039", available: "available", description: "(1pack x $3.75)", price: 3.75, img: "image/4015.jpg" },
+      { id: 39, name: "stand for phone item:#0039", available: "available", description: "(1pack x $4.75)", price: 4.75, img: "image/4015.jpg" },
 
-      { id: 40, name: "car phone holder item:#0040",available: "available", description: "(1pack x $5.75)",  price: 5.75, img: "image/4927.jpg" },
+      { id: 40, name: "car phone holder item:#0040",available: "available", description: "(1pack x $4.75)",  price: 4.75, img: "image/4927.jpg" },
       
       { id: 41, name: "car phone holder item:#0041",available: "available", description: "(1pack x $2.75)",  price: 2.75, img: "image/60940.jpg" },
 
-      { id: 42, name: "car phone holder item:#0042",available: "available", description: "(1pack x $4.75)",  price: 4.75, img: "image/61001.jpg" },
+      { id: 42, name: "car phone holder item:#0042",available: "available", description: "(1pack x $4.50)",  price: 4.50, img: "image/61001.jpg" },
 
-      { id: 43, name: "Car ipad holder item:#0043", available: "available", description: "(1pack x $6.75)", price: 6.75, img: "image/61035.jpg" },
+      { id: 43, name: "Car ipad holder item:#0043", available: "available", description: "(1pack x $6.50)", price: 6.50, img: "image/61035.jpg" },
 
-      { id: 44, name: "car phone holder(magnet) item:#0044", available: "available", description: "(1pack x $5.75)", price: 5.75, img: "image/61058.jpg" },
+      { id: 44, name: "car phone holder(magnet) item:#0044", available: "available", description: "(1pack x $6.25)", price: 6.25, img: "image/61058.jpg" },
       
-      { id: 45, name: "aux adapter headphone item:#0045",available: "closeout deal", description: "(6pack x $1.50)",  price: 9.00, img: "image/61206.jpg" },
+      { id: 45, name: "aux adapter headphone item:#0045",available: "closeout deal", description: "(6pack x $1.25)",  price: 7.50, img: "image/61206.jpg" },
 
-      { id: 46, name: "aux adapter headphone item:#0046",available: "closeout deal", description: "(6pack x $1.50)",  price: 9.00, img: "image/61258.jpg" },
+      { id: 46, name: "aux adapter headphone item:#0046",available: "closeout deal", description: "(6pack x $1.25)",  price: 7.50, img: "image/61258.jpg" },
 
       { id: 47, name: "aux adapter headphone item:#0047", available: "closeout deal", description: "(6pack x $1.75)", price: 10.50, img: "image/61610.jpg" },
       
@@ -122,10 +122,10 @@ cartBtn.addEventListener("click", () => {
 
       { id: 55, name: "2-in-1 usb to micro-usb(old style) item:#0055",available: "available", description: "(6pack x $1.75)", price: 10.50, img: "image/83942.jpg" },
       
-      { id: 56, name: "car phone holder item:#0056",available: "available", description: "(1pack x $4.75)", price: 4.75, img: "image/85612.jpg" },
+      { id: 56, name: "car phone holder item:#0056",available: "available", description: "(1pack x $3.50)", price: 3.50, img: "image/85612.jpg" },
 
 
-      { id: 59, name: "aux adapter headphone item:#0059",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/161455.jpg" },
+      { id: 59, name: "aux adapter headphone item:#0059",available: "closeout deal", description: "(6pack x $1.25)", price: 7.50, img: "image/161455.jpg" },
 
        { id: 60, name: "universal adapter item:#0060",available: "available", description: "(1pack x $3.25", price: 3.25, img: "image/20261211015459.jpg" },
       
@@ -142,28 +142,28 @@ cartBtn.addEventListener("click", () => {
 
       { id: 67, name: "car phone holder  item:#0067",available: "available", description: "(1pack x $3.75)", price: 3.75, img: "image/92481208257628188.jpg" },
       
-      { id: 68, name: "aux adapter headphone item:#0068",available: "available", description: "(6pack x $1.50)", price: 9.00, img: "image/116561031549947765.jpg" },
+      { id: 68, name: "aux adapter headphone item:#0068",available: "available", description: "(6pack x $1.25)", price: 7.50, img: "image/116561031549947765.jpg" },
 
       { id: 69, name: "2-in-1 Cable for iphone/samsung item:#0069",available: "available", description: "(6pack x $2.75)", price: 16.50, img: "image/135213148648749621.jpg" },
 
-      { id: 72, name: "ipad holder item:#0072",available: "available", description: "(1pack x $6.75)", price: 6.75, img: "image/332157990790598148.jpg" },
+      { id: 72, name: "ipad holder item:#0072",available: "available", description: "(1pack x $4.75)", price: 4.75, img: "image/332157990790598148.jpg" },
 
       { id: 77, name: "type-c headphone for iphone / samsung item:#0077",available: "available", description: "(6pack x $2.50)", price: 15.00, img: "image/538699412069421816.jpg" },
 
       { id: 78, name: "type-c headphone item:#0078",available: "available", description: "(6pack x $2.50)", price: 15.00, img: "image/548138901269441236.jpg" },
 
-      { id: 79, name: "aux adapter headphone item:#0079",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/612527160976303556.jpg" },
+      { id: 79, name: "aux adapter headphone item:#0079",available: "closeout deal", description: "(6pack x $1.25)", price: 7.50, img: "image/612527160976303556.jpg" },
 
       
-       { id: 80, name: "aux adapter headphone item:#0080",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/612645259954560356.jpg" },
+       { id: 80, name: "aux adapter headphone item:#0080",available: "closeout deal", description: "(6pack x $1.25)", price: 7.50, img: "image/612645259954560356.jpg" },
       
       { id: 81, name: "type-c headphone for iphone / samsung item:#0081",available: "available", description: "(6pack x $2.50)", price: 15.00, img: "image/615080506491404062.jpg" },
 
-      { id: 82, name: "car phone holder item:#0082",available: "available", description: "(1pack x $4.75)", price: 4.75, img: "image/643790331897706916.jpg" },
+      { id: 82, name: "car phone holder item:#0082",available: "available", description: "(1pack x $6.75)", price: 6.75, img: "image/643790331897706916.jpg" },
 
-      { id: 83, name: "aux adapter headphone item:#0083",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/657249286470942757.jpg" },
+      { id: 83, name: "aux adapter headphone item:#0083",available: "closeout deal", description: "(6pack x $1.25)", price: 7.50, img: "image/657249286470942757.jpg" },
 
-      { id: 84, name: "aux adapter headphone  item:#0084",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/676991999928315748.jpg" },
+      { id: 84, name: "aux adapter headphone  item:#0084",available: "closeout deal", description: "(6pack x $1.25)", price: 7.50, img: "image/676991999928315748.jpg" },
       
       { id: 85, name: "10ft type-c to iphone item:#0085",available: "available", description: "(6pack x $2.25)", price: 13.50, img: "image/682534779329802860.jpg" },
 
@@ -183,9 +183,9 @@ cartBtn.addEventListener("click", () => {
 
       { id: 98, name: "2-in-1 car charger item:#0098",available: "available", description: "(6pack x $3.50)", price: 21.00, img: "image/IMG_7245.jpg" },
 
-      { id: 102, name: "6ft type-c to iphone cable sitem:#102",available: "available", description: "(6pack x $2.25)",  price: 13.50, img: "image/IMG_7272.jpg" },
+      { id: 102, name: "6ft type-c to iphone cable sitem:#102",available: "available", description: "(6pack x $2.00)",  price: 12.00, img: "image/IMG_7272.jpg" },
 
-      { id: 104, name: "10ft type-c to iphone cable item:#0104",available: "available", description: "(6pack x $2.50)",  price: 15.00, img: "image/IMG_7274.jpg" },
+      { id: 104, name: "10ft type-c to iphone cable item:#0104",available: "available", description: "(6pack x $2.25)",  price: 13.50, img: "image/IMG_7274.jpg" },
    
 
      { id: 109, name: "type-c to iphone cable item:#0109",available: "available", description: "(6pack x $1.75)",  price: 10.50, img: "image/IMG_7279.jpg" },
@@ -271,7 +271,7 @@ cartBtn.addEventListener("click", () => {
 
       { id: 160, name: "powerbank for iphone / samsung item:#0160",available: "available", description: "(1pack x $12.00)",  price: 12.00, img: "image/IMG_7335.jpg" },
 
-      { id: 161, name: "wireless headphone item:#0161",available: "assort color: black, red, blue,", description: "(1pack x $4.75)",  price: 4.75, img: "image/IMG_7336.jpg" },
+      { id: 161, name: "wireless headphone item:#0161",available: "assort color: black, red, blue,", description: "(1pack x $5.75)",  price: 5.75, img: "image/IMG_7336.jpg" },
 
       { id: 162, name: "5-in-1 cable for iphone / samsung item:#0162",available: "available", description: "(1pack x $2.75)",  price: 2.75, img: "image/IMG_7337.jpg" },
 
@@ -314,21 +314,21 @@ cartBtn.addEventListener("click", () => {
       
       { id: 185, name: "type-c headphone for iphone / samsung item:#0185",available: "available", description: "(6pack x $2.75)",  price: 16.50, img: "image/IMG_7362.jpg" },
 
-      { id: 186, name: "aux adapter headphone item:#0186",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/IMG_7375.jpg" },
+      { id: 186, name: "aux adapter headphone item:#0186",available: "closeout deal", description: "(6pack x $1.25)", price: 7.50, img: "image/IMG_7375.jpg" },
 
-      { id: 187, name: "aux adapter headphone item:#0187",available: "closeout deal", description: "(6pack x $1.50)",  price: 9.00, img: "image/IMG_7376.jpg" },
+      { id: 187, name: "aux adapter headphone item:#0187",available: "closeout deal", description: "(6pack x $1.25)",  price: 1.25, img: "image/IMG_7376.jpg" },
 
-      { id: 188, name: "aux adapter headphone item:#0188",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/IMG_7377.jpg" },
+      { id: 188, name: "aux adapter headphone item:#0188",available: "closeout deal", description: "(6pack x $1.25)", price: 7.50, img: "image/IMG_7377.jpg" },
 
-      { id: 189, name: "aux adapter headphone item:#0189",available: "closeout deal", description: "(6pack x $1.50)",  price: 9.00, img: "image/IMG_7378.jpg" },
+      { id: 189, name: "aux adapter headphone item:#0189",available: "closeout deal", description: "(6pack x $1.25)",  price: 7.50, img: "image/IMG_7378.jpg" },
 
       { id: 189, name: "aux adapter headphone item:#0189",available: "closeout deal", description: "(6pack x $1.50)",  price: 9.00, img: "image/IMG_7379.jpg" },
 
-      { id: 190, name: "aux adapter headphone item:#0190",available: "closeout deal", description: "(6pack x $1.50)", price: 9.00, img: "image/IMG_7380.jpg" },
+      { id: 190, name: "aux adapter headphone item:#0190",available: "closeout deal", description: "(6pack x $1.25)", price: 7.50, img: "image/IMG_7380.jpg" },
 
      { id: 191, name: "car phone holder item:#0191",available: "available", description: "(1pack x $3.75)",  price: 3.75, img: "image/IMG_7386.jpg" },
 
-      { id: 194, name: "car phone holder item:#0194",available: "available", description: "(1pack x $4.75)",  price: 4.75, img: "image/IMG_7393.jpg" },
+      { id: 194, name: "car phone holder item:#0194",available: "available", description: "(1pack x $3.25)",  price: 3.25, img: "image/IMG_7393.jpg" },
 
  
       
@@ -336,13 +336,13 @@ cartBtn.addEventListener("click", () => {
 
 
 
-      { id: 199, name: "2-in-1 wall charger  item:#0199",available: "available", description: "(6pack x $2.75)",  price: 16.50, img: "image/IMG_7401.jpg" },
+      { id: 199, name: "2-in-1 wall charger  item:#0199",available: "available", description: "(6pack x $2.50)",  price: 15.00, img: "image/IMG_7401.jpg" },
 
       { id: 201, name: "type-c headphone for iphone / samsung item:#0201",available: "available", description: "(6pack x $2.50)",  price: 15.00, img: "image/IMG_7406.jpg" },
 
-      { id: 202, name: "car holder for iphone  item:#0202",available: "available", description: "(1pack x $4.75)",   price: 4.75, img: "image/IMG_7415.jpg" },
+      { id: 202, name: "car holder for iphone  item:#0202",available: "available", description: "(1pack x $6.75)",   price: 6.75, img: "image/IMG_7415.jpg" },
 
-      { id: 203, name: "Car phone holder  item:#0203",available: "available", description: "(1pack x $4.75)",  price: 4.75, img: "image/IMG_7416.jpg" },
+      { id: 203, name: "Car phone holder  item:#0203",available: "available", description: "(1pack x $3.25)",  price: 3.25, img: "image/IMG_7416.jpg" },
 
       { id: 205, name: "10ft usb to iphone item:#0205",available: "available", description: "(6pack x $2.25)",  price: 13.50, img: "image/IMG_7424.jpg" },
 
