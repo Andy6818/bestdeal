@@ -375,7 +375,21 @@ cartBtn.addEventListener("click", () => {
   
       { id: 224, name: "5-in-1 wall charger item:#0224", available: "available", description: "(1pack x $5.95)", price: 5.95, img: "image/20261215095549.jpg" },
 
-         { id: 225, name: "type-c to type-c item:#0225", available: "available", description: "(6pack x $2.00)", price: 12.00, img: "image/20261215095108.jpg" },
+     { id: 225, name: "type-c to type-c item:#0225", available: "available", description: "(6pack x $2.00)", price: 12.00, img: "image/20261215095108.jpg" },
+
+      { id: 226, name: "car phone holder magnet item:#0226", available: "available", description: "(1pack x $2.75)", price: 2.75, img: "image/20261226215824.jpg" },
+
+        
+      { id: 227, name: "car phone holder item:#0227", available: "available", description: "(1pack x $3.75)", price: 3.75, img: "image/20261226220522.jpg" },
+
+      { id: 228, name: "aux adapter for iphone  item:#0224", available: "available", description: "(6pack x $2.75)", price: 16.50, img: "image/20261226220942.jpg" },
+
+     { id: 229, name: "aux adapter to type-c item:#0225", available: "available", description: "(6pack x $2.75)", price: 16.50, img: "image/20261226221035.jpg" },
+
+      { id: 230, name: "aux headphone adapter to type-c  item:#0226", available: "available", description: "(6pack x $1.50)", price: 9, img: "image/20261226222341.jpg" },
+
+        
+      { id: 231, name: "aux headphone adapter for iphone item:#0227", available: "available", description: "(6pack x $1.50)", price: 9, img: "image/20261226223020.jpg" },
 
 
 
